@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Creativo | Impresionismo Digital</title>
+
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Iconos (Bootstrap Icons) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+
+    <!-- Canvas para animación de fondo -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navegación -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">UNIVERSO<span style="color:white;">MAAT</span><span style="color:#00f3ff; font-family: 'Times New Roman', serif;">444</span></a>
+            <button class="navbar-toggler navbar-dark" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#alma">Alma</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#mente">Mente</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#cuerpo">Cuerpo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#espiritu">Espíritu</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="alma" class="hero-section">
+        <div class="container hero-content">
+            <h1 class="text-neon"><span class="texto-animado">"La ruta del alma<br>ofrece experiencias para despertar tu conciencia..."</span></h1>
+            <p><span class="subtext">El potencial humano plasmado en el lapso de una vida completa.</span></p>
+            <a href="#mente" class="btn-neon">Explore your essence</a>
+        </div>
+    </header>
+
+    <!-- Sección Categorías -->
+    <section id="mente" class="py-5">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Dimensiones Etéreas</h2>
+            </div>
+            
+            <div class="row g-4 mt-4">
+                <!-- Música -->
+                <div class="col-md-4 reveal">
+                    <div class="category-card">
+                        <div class="card-img-wrapper">
+                            <!-- Seed: music -->
+                            <img src="assets\rr1.webp" alt="Música">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Reino Emocional</h3>
+                            <p class="card-text">Composición electrónica y digital, producción de beats, diseño sonoro inmersivo.</p>
+                            <a href="https://maat444.github.io/KlistronSMind/" target="_blank" rel="noopener noreferrer" class="btn-card">Visitar Dimensión IX <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Libros y Blog -->
+                <div class="col-md-4 reveal">
+                    <div class="category-card">
+                        <div class="card-img-wrapper">
+                            <!-- Seed: writing -->
+                            <img src="assets\rr2.webp" alt="Blog">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Reino Espiritual</h3>
+                            <p class="card-text">Reflexiones sobre el potencial humano, Componentes de Integración Sistémica.</p>
+                            <a href="https://maat444.github.io/didactcomp8/" target="_blank" rel="noopener noreferrer" class="btn-card">Consejo interestelar <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Diseño Web -->
+                <div class="col-md-4 reveal">
+                    <div class="category-card">
+                        <div class="card-img-wrapper">
+                            <!-- Seed: webdesign -->
+                            <img src="assets\rr3.webp" alt="Diseño Web">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Reino Mental</h3>
+                            <p class="card-text">Interfaces funcionales con alma estética. Desarrollo front-end enfocado en la experiencia del usuario.</p>
+                            <a href="https://maat444.github.io/divheadstudio/" target="_blank" rel="noopener noreferrer" class="btn-card">Conectar Matrix <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pintura Acrílico -->
+                <div class="col-md-4 reveal">
+                    <div class="category-card">
+                        <div class="card-img-wrapper">
+                            <!-- Seed: paint -->
+                            <img src="assets\rr4.webp" alt="Pintura">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Reino Astral</h3>
+                            <p class="card-text">Texturas físicas, explosión de color y técnicas empíricas aplicadas a lienzos contemporáneos.</p>
+                            <a href="https://maat444.github.io/pteletepan/" target="_blank" rel="noopener noreferrer" class="btn-card">Consagrar Salón <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Artesanías -->
+                <div class="col-md-4 reveal">
+                    <div class="category-card">
+                        <div class="card-img-wrapper">
+                            <!-- Seed: craft -->
+                            <img src="assets\rr5.webp" alt="Artesanías">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Reino Cuántico</h3>
+                            <p class="card-text">Fantasía emocional hecha a mano. Fusión de material reciclado con técnicas Aesthetic.</p>
+                            <a href="https://maat444.github.io/fundamentos-programables/" target="_blank" rel="noopener noreferrer" class="btn-card">Ir al cielo <i class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Info Extra (Placeholder para completar grid si es necesario) -->
+                <div class="col-md-4 reveal">
+                    <div class="category-card d-flex align-items-center justify-content-center text-center p-4" style="border-style: dashed; border-color: var(--neon-purple);">
+                        <div>
+                            <h3 class="text-neon mb-3">¿Estás inspirado?</h3>
+                            <p class="card-text">Tu aporte es parte de la evolución celestial.</p>
+                            <a href="#espiritu" class="btn-neon mt-2">!Pteletranspórtate¡</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Perfil del Creador -->
+    <section id="cuerpo" class="profile-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-5 text-center reveal">
+                    <img src="https://picsum.photos/seed/artist/400/400" alt="Creador" class="profile-img mb-4">
+                </div>
+                <div class="col-md-7 reveal">
+                    <h2 class="section-title">NumenMaat</span><span style="color:#00f3ff; font-family: 'Times New Roman', serif;">444</span> is:</h2>
+                    <h4 class="mb-3" style="color: var(--neon-yellow);">Fredy López Pérez </span><span style="color:#2f00ff; font-family: 'Times New Roman', serif;">1985</span></h4>
+                    <p class="lead text-white-50">
+                        "El Arte es Largo y Nuestro Tiempo es Corto". El potencial humano es infinito por el espíritu, cada segundo es cuenta regresiva para el cuerpo físico."
+                    </p>
+                    <p>
+                        Los reinos para el ser humano pueden estar ligados a la parte animal, pero por su conexión espiritual, la mente puede alcanzar estados donde los reinos 
+                        espirituales se abren en la forma de expresiones artísticas, ceremoniales, devocionales. Esto es UNIVERSOMAAT444.
+                    </p>
+                    <div class="mt-4 d-flex justify-content-center flex-wrap">
+                        <span class="badge rounded-pill bg-transparent border border-info text-info me-2">Espíritu</span>
+                        <span class="badge rounded-pill bg-transparent border border-info text-info me-2">Mente</span>
+                        <span class="badge rounded-pill bg-transparent border border-info text-info">Cuerpo</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="espiritu" class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 reveal">
+                    <div class="text-center mb-5">
+                        <h2 class="section-title">Ptelequinesis</h2>
+                        <p class="text-white-50">¿Algo de esto resuena contigo? Escríbelo y déjame conocer tu punto de vista.</p>
+                    </div>
+
+                    <form id="contactForm" class="contact-form needs-validation" novalidate autocomplete="on">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="name" class="form-label">Nombre</label>
+                                <input type="text" class="form-control" id="name" name="name" autocomplete="name" autocapitalize="words" required>
+                                <div class="invalid-feedback">Por favor ingresa tu nombre.</div>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" class="form-control" id="email" name="email" autocomplete="email" inputmode="email" required>
+                                <div class="invalid-feedback">Por favor ingresa un email válido.</div>
+                            </div>
+                            <div class="col-12">
+                                <label for="subject" class="form-label">Asunto</label>
+                                <select class="form-control" id="subject" name="subject" autocomplete="off">
+                                    <option value="Reino Espiritual">Reino Espiritual</option>
+                                    <option value="Reino Emocional">Reino Emocional</option>
+                                    <option value="Reino Mental">Reino Mental</option>
+                                    <option value="Reino Astral">Reino Astral</option>
+                                    <option value="Reino Cuántico">Reino Cuántico</option>
+                                </select>
+                            </div>
+                            <div class="col-12">
+                                <label for="message" class="form-label">Mensaje</label>
+                                <textarea class="form-control" id="message" name="message" rows="5" autocomplete="off" required></textarea>
+                                <div class="invalid-feedback">No olvides escribir tu mensaje.</div>
+                            </div>
+                            <div class="col-12 text-center mt-4">
+                                <button type="submit" class="btn-submit">Enviar Mensaje <i class="bi bi-send-fill"></i></button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Citas -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Mi sitio, mis reglas.</h2>
+            </div>
+        
+            <div class="row g-4 justify-content-center">
+                <!-- Tarjeta 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100 bg-dark border-secondary shadow">
+                        <div class="card-body d-flex align-items-center justify-content-center text-center p-4">
+                            <p class="citatext mb-0">
+                                "La mejor forma de empezar algo es dejar de hablar de ello y ponerse a hacerlo." — Walt Disney
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100 bg-dark border-secondary shadow">
+                        <div class="card-body d-flex align-items-center justify-content-center text-center p-4">
+                            <p class="citatext mb-0">
+                                "El mejor momento para plantar un árbol fue hace veinte años. El segundo mejor momento es ahora." — Proverbio chino
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100 bg-dark border-secondary shadow">
+                        <div class="card-body d-flex align-items-center justify-content-center text-center p-4">
+                            <p class="citatext mb-0">
+                                "No es sobre las ideas. Sino sobre hacer que estas se vuelvan realidad." — Scott Belsky
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div> 
+    </section>
+
+    <!-- Sección de Imagen destacada -->
+    <section class="secretlove-section py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Muestra de Talento</h2>
+            </div>
+            <div class="secretlove-frame reveal">
+                <img src="assets/secretlove.webp" alt="Secret Love" class="secretlove-image img-fluid" loading="eager">
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="mb-3">
+                <a href="https://www.instagram.com/gardenworld_corporartion/" target="_blank" rel="noopener noreferrer" class="text-white mx-2 fs-5"><i class="bi bi-instagram"></i></a>
+                <a href="https://web.facebook.com/home.php?_rdc=10&_rdr#" target="_blank" rel="noopener noreferrer" class="text-white mx-2 fs-5"><i class="bi bi-facebook"></i></a>
+                <a href="https://github.com/maat444" target="_blank" rel="noopener noreferrer" class="text-white mx-2 fs-5"><i class="bi bi-github"></i></a>
+            </div>
+            <p>&copy; <span id="year"></span> Fredy López Pérez 1985 | </span><span class="footercolor">Impresionismo Digital.</span> Todos los derechos reservados y consagrados a </span><span style="color:#00f3ff; font-family: 'Times New Roman', serif;">UNIVERSO</span><span style="color:white;">MAAT</span><span style="color:#00f3ff; font-family: 'Times New Roman', serif;">444</span>.</p>
+        </div>
+    </footer>
+
+    <!-- Contenedor de Toasts -->
+    <div id="toast-container"></div>
+
+    <!-- Scripts Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <!-- Script personalizado -->
+    <script src="js/script.js"></script>
+</body>
+</html>
